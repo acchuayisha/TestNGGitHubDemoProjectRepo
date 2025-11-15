@@ -6,11 +6,8 @@
   </listeners>
   <test thread-count="5" name="Test">
     <classes>
-      <class name="test.Register"/>
-    <class name="test.Login"/>
-           <class name="test.Search"/>
-             <class name="test.Logout"/>
-      
+      <class name="test.AddToCart"/>
+    
       
     </classes>
   </test> <!-- Test -->

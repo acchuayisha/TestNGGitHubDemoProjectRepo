@@ -12,9 +12,11 @@ import org.openqa.selenium.safari.SafariDriver;
 import pages.AccountLogout;
 import pages.AccountPage;
 import pages.AccountSuccessPage;
+import pages.CartPage;
 import pages.HomePage;
 import pages.LoginPage;
 import pages.NewsLettersPage;
+import pages.ProductPage;
 import pages.RegisterPage;
 import pages.SearchPage;
 import utils.CommonUtils;
@@ -35,6 +37,8 @@ public class Base {
 	
 	public SearchPage searchPage;
 	public AccountLogout accountLogoutPage;
+	public ProductPage productPage;
+	public CartPage cartPage;
 	public MyXLSReader myXLSReader;
 	
 	public WebDriver openApplicationURLInTheBrowser() {

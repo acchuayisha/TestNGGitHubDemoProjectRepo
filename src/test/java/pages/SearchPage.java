@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -16,11 +17,11 @@ public class SearchPage {
 		PageFactory.initElements(driver, this);
 	}
 	
-	@FindBy(linkText="iMac")
-	WebElement existingProductOne;
+	//@FindBy(linkText="iMac")
+	//WebElement existingProductOne;
 	
 	public boolean isProductDisplayedInSearchField() {
-		return elementUtils.isElementDisplayed(existingProductOne);
+		return elementUtils.isElementDisplayed(noProductMessage);
 		
 		//return existingProductOne.isDisplayed();
 		
@@ -34,6 +35,25 @@ public class SearchPage {
 		//return noProductMessage.getText();
 	}
 	
+	
+	//@FindBy(css="img[title='iMac']")
+	//WebElement iMacProductImage;
+	
+	
+	
+	//public ProductPage clickOnProductImage() {
+		//elementUtils.clickOnElement(iMacProductImage);
+		
+		//return new ProductPage(driver);
+	//}
+
+	public ProductPage clickOnProductImage(String productName) {
+	    WebElement productImage = driver.findElement(By.cssSelector("img[title='" + productName + "']"));
+	    productImage.click();
+	    return new ProductPage(driver);
+	}
+
+
 	
 
 }

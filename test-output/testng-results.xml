@@ -1,151 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-24T15:15:07 GST" name="Suite" finished-at="2025-10-24T15:16:09 GST" duration-ms="61520">
+  <suite started-at="2025-11-04T12:26:46 GST" name="Default suite" finished-at="2025-11-04T12:27:16 GST" duration-ms="29482">
     <groups>
     </groups>
-    <test started-at="2025-10-24T15:15:07 GST" name="Test" finished-at="2025-10-24T15:16:09 GST" duration-ms="61520">
-      <class name="test.Register">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:07 GST" name="setup" finished-at="2025-10-24T15:15:13 GST" duration-ms="5561" status="PASS">
+    <test started-at="2025-11-04T12:26:46 GST" name="Default test" finished-at="2025-11-04T12:27:16 GST" duration-ms="29482">
+      <class name="test.AddToCart">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:26:46 GST" name="setUp" finished-at="2025-11-04T12:26:48 GST" duration-ms="2241" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyRegisterAccountUsingMandatoryFields()[pri:1, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:13 GST" name="verifyRegisterAccountUsingMandatoryFields" finished-at="2025-10-24T15:15:17 GST" duration-ms="4151" status="PASS">
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAddToCartFunctionality(java.lang.String)[pri:1, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:26:48 GST" name="verifyAddToCartFunctionality" data-provider="products" finished-at="2025-11-04T12:26:56 GST" duration-ms="7905" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iMac]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegisterAccountUsingMandatoryFields -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:17 GST" name="teardown" finished-at="2025-10-24T15:15:17 GST" duration-ms="229" status="PASS">
+        </test-method> <!-- verifyAddToCartFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:26:56 GST" name="tearDown" finished-at="2025-11-04T12:26:57 GST" duration-ms="185" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:17 GST" name="setup" finished-at="2025-10-24T15:15:21 GST" duration-ms="3563" status="PASS">
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:26:57 GST" name="setUp" finished-at="2025-11-04T12:26:58 GST" duration-ms="1709" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyRegisterAccountUsingAllField()[pri:2, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:21 GST" name="verifyRegisterAccountUsingAllField" finished-at="2025-10-24T15:15:24 GST" duration-ms="3193" status="PASS">
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAddToCartFunctionality(java.lang.String)[pri:1, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:26:58 GST" name="verifyAddToCartFunctionality" data-provider="products" finished-at="2025-11-04T12:27:06 GST" duration-ms="7707" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[iPhone]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegisterAccountUsingAllField -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:24 GST" name="teardown" finished-at="2025-10-24T15:15:24 GST" duration-ms="204" status="PASS">
+        </test-method> <!-- verifyAddToCartFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:27:06 GST" name="tearDown" finished-at="2025-11-04T12:27:06 GST" duration-ms="170" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:24 GST" name="setup" finished-at="2025-10-24T15:15:28 GST" duration-ms="3249" status="PASS">
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:27:06 GST" name="setUp" finished-at="2025-11-04T12:27:08 GST" duration-ms="1704" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyRegisterAccountSayinYesToNewsLetterField()[pri:3, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:28 GST" name="verifyRegisterAccountSayinYesToNewsLetterField" finished-at="2025-10-24T15:15:32 GST" duration-ms="4304" status="PASS">
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAddToCartFunctionality(java.lang.String)[pri:1, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:27:08 GST" name="verifyAddToCartFunctionality" data-provider="products" finished-at="2025-11-04T12:27:15 GST" duration-ms="7638" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Palm Treo Pro]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyRegisterAccountSayinYesToNewsLetterField -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:32 GST" name="teardown" finished-at="2025-10-24T15:15:32 GST" duration-ms="154" status="PASS">
+        </test-method> <!-- verifyAddToCartFunctionality -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.AddToCart@18a136ac]" started-at="2025-11-04T12:27:15 GST" name="tearDown" finished-at="2025-11-04T12:27:16 GST" duration-ms="166" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:32 GST" name="setup" finished-at="2025-10-24T15:15:35 GST" duration-ms="3037" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyRegisterAccountSayinNoToNewsLetterField()[pri:4, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:35 GST" name="verifyRegisterAccountSayinNoToNewsLetterField" finished-at="2025-10-24T15:15:39 GST" duration-ms="3773" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyRegisterAccountSayinNoToNewsLetterField -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Register@443118b0]" started-at="2025-10-24T15:15:39 GST" name="teardown" finished-at="2025-10-24T15:15:39 GST" duration-ms="172" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- test.Register -->
-      <class name="test.Logout">
-        <test-method is-config="true" signature="setpup()[pri:0, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:15:57 GST" name="setpup" finished-at="2025-10-24T15:15:59 GST" duration-ms="2040" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setpup -->
-        <test-method signature="logoutFromMyAccountDropMenuOption()[pri:1, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:15:59 GST" name="logoutFromMyAccountDropMenuOption" finished-at="2025-10-24T15:16:03 GST" duration-ms="3837" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logoutFromMyAccountDropMenuOption -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:16:03 GST" name="teardown" finished-at="2025-10-24T15:16:03 GST" duration-ms="183" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setpup()[pri:0, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:16:03 GST" name="setpup" finished-at="2025-10-24T15:16:05 GST" duration-ms="2083" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setpup -->
-        <test-method signature="logoutFromRightCornerOption()[pri:2, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:16:05 GST" name="logoutFromRightCornerOption" finished-at="2025-10-24T15:16:08 GST" duration-ms="3202" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logoutFromRightCornerOption -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Logout@477b4cdf]" started-at="2025-10-24T15:16:08 GST" name="teardown" finished-at="2025-10-24T15:16:09 GST" duration-ms="202" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- test.Logout -->
-      <class name="test.Search">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:48 GST" name="setup" finished-at="2025-10-24T15:15:50 GST" duration-ms="2081" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyingSearchingExistingProductName()[pri:1, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:50 GST" name="verifyingSearchingExistingProductName" finished-at="2025-10-24T15:15:51 GST" duration-ms="860" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyingSearchingExistingProductName -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:51 GST" name="teardown" finished-at="2025-10-24T15:15:51 GST" duration-ms="186" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:51 GST" name="setup" finished-at="2025-10-24T15:15:53 GST" duration-ms="1953" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyingSearchingNonExistingProductName()[pri:2, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:53 GST" name="verifyingSearchingNonExistingProductName" finished-at="2025-10-24T15:15:54 GST" duration-ms="782" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyingSearchingNonExistingProductName -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:54 GST" name="teardown" finished-at="2025-10-24T15:15:54 GST" duration-ms="175" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:54 GST" name="setup" finished-at="2025-10-24T15:15:56 GST" duration-ms="2113" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="verifyingSearchingWithoutGivingAnyProductName()[pri:3, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:56 GST" name="verifyingSearchingWithoutGivingAnyProductName" finished-at="2025-10-24T15:15:57 GST" duration-ms="544" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyingSearchingWithoutGivingAnyProductName -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Search@3eb25e1a]" started-at="2025-10-24T15:15:57 GST" name="teardown" finished-at="2025-10-24T15:15:57 GST" duration-ms="169" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- test.Search -->
-      <class name="test.Login">
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:39 GST" name="setup" finished-at="2025-10-24T15:15:42 GST" duration-ms="2646" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="VerifyLoginWithValidCredentials()[pri:1, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:42 GST" name="VerifyLoginWithValidCredentials" finished-at="2025-10-24T15:15:43 GST" duration-ms="1666" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginWithValidCredentials -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:43 GST" name="teardown" finished-at="2025-10-24T15:15:44 GST" duration-ms="195" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:44 GST" name="setup" finished-at="2025-10-24T15:15:46 GST" duration-ms="2769" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="VerifyLoginWithInValidCredentials()[pri:2, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:46 GST" name="VerifyLoginWithInValidCredentials" finished-at="2025-10-24T15:15:48 GST" duration-ms="1590" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- VerifyLoginWithInValidCredentials -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:test.Login@6743e411]" started-at="2025-10-24T15:15:48 GST" name="teardown" finished-at="2025-10-24T15:15:48 GST" duration-ms="149" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- teardown -->
-      </class> <!-- test.Login -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.AddToCart -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
